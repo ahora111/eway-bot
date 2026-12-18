@@ -127,7 +127,7 @@ jobs:
         WC_CONSUMER_SECRET: ${{ secrets.WC_CONSUMER_SECRET }}
         EWAYS_USERNAME: ${{ secrets.EWAYS_USERNAME }}
         EWAYS_PASSWORD: ${{ secrets.EWAYS_PASSWORD }}
-        SELECTED_IDS_STRING: "1582:21151-allz,1584-all-allz|16777:all-allz|4882:all-allz|16778:22570-all-allz"
+        SELECTED_IDS_STRING: "1582:14548-allz,1584-all-allz,1593-2389-all-allz,1583-all-allz,20093-all-allz|1394:1500-all-allz,1398-all-allz,9426-13861-all-allz|11939:16706-all-allz,4168-all-allz,4223-all-allz,4219-all-allz|16777:all-allz|4882:all-allz"
         ONLY_AVAILABLE_FETCH: "true"
         HTML_NO_COUNT_FILTER: "true"
         SKIP_ZERO_PRICE: "true"
