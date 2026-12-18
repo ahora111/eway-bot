@@ -1,3 +1,4 @@
+
 name: Run Eways Bot
 
 on:
@@ -88,9 +89,9 @@ jobs:
         path: |
           products_cache.json
           unavailable_confirm.json
-        key: products-cache-${{ github.run_id }}
+        key: products-cache-v2-${{ github.run_id }}
         restore-keys: |
-          products-cache-
+          products-cache-v2-
 
     - name: Verify products cache
       run: |
@@ -127,18 +128,15 @@ jobs:
         EWAYS_USERNAME: ${{ secrets.EWAYS_USERNAME }}
         EWAYS_PASSWORD: ${{ secrets.EWAYS_PASSWORD }}
         SELECTED_IDS_STRING: "1582:21151-allz,1584-all-allz|16777:all-allz|4882:all-allz|16778:22570-all-allz"
-        # فیلتر موجودی (فقط محصولات موجود از منبع)
         ONLY_AVAILABLE_FETCH: "true"
         HTML_NO_COUNT_FILTER: "true"
         SKIP_ZERO_PRICE: "true"
         DETAIL_AVAILABLE_GUARD: "true"
-        # تصاویر
         MAX_IMAGES_PER_PRODUCT: "5"
         DEAD_IMAGE_CHECK: "true"
         GALLERY_BACKFILL: "true"
         MAX_IMAGE_UPDATES_PER_RUN: "40"
         IMAGES_REPLACE_FOREIGN: "true"
-        # ناموجود/حذف
         UNAVAILABLE_MODE: "delete"
         UNAVAILABLE_CONFIRM_RUNS: "2"
         DELETE_ABSENT_FROM_SOURCE: "true"
@@ -156,7 +154,7 @@ jobs:
         path: |
           products_cache.json
           unavailable_confirm.json
-        key: products-cache-${{ github.run_id }}
+        key: products-cache-v2-${{ github.run_id }}
 
     # -------------------------------
     # LOGS
